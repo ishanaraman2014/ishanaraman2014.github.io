@@ -2,19 +2,25 @@
 <!--
     GENERIC POLICY - one file, every app, no edits.
 
-    Nothing here names a single app or depends on scripting, so the identical file is used
-    in two places:
+    Nothing here names a single app or depends on scripting, so the identical file serves:
 
-      1. hosted at https://ishanaraman2014.github.io/privacy-policy.html, which is the
-         privacy policy URL for every Play listing;
-      2. bundled in each app as app/src/main/assets/privacy_policy.html.
+      1. the privacy policy URL for every Play listing, hosted at
+         https://ishanaraman2014.github.io/privacy-policy.html
+      2. the reference copy for the in-app policy screen (res/values/privacy_policy.xml).
 
-    Change one, change both. There is nothing else to keep in step.
+    Change one, change both. The in-app screen is a condensed version of this document;
+    it must never contradict it.
+
+    Written to describe the whole catalogue accurately: some apps bundle their audio and
+    images and work offline, others stream or download content. Both cases are covered, so
+    no per-app editing is required.
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy policy for the devotional Android applications published by Ini.">
+<meta name="robots" content="index, follow">
 <title>Privacy Policy</title>
 <style>
   :root { color-scheme: light dark; }
@@ -45,51 +51,95 @@
   }
   .summary p { margin: 0 0 8px; }
   .summary p:last-child { margin-bottom: 0; }
+  .note {
+    background: #fbf7ef;
+    border-left: 4px solid #c9a227;
+    padding: 12px 14px;
+    border-radius: 4px;
+    margin: 16px 0;
+  }
+  .note p { margin: 0; }
   table { width: 100%; border-collapse: collapse; margin: 10px 0; }
   th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid #e3e3e3; font-size: 14px; vertical-align: top; }
   th { font-weight: 600; }
   code { background: #f0f0f0; padding: 1px 4px; border-radius: 3px; font-size: 13px; word-break: break-all; }
+  a { color: #1a5fb4; }
+  .toc { font-size: 14px; }
+  .toc ul { padding-left: 20px; }
+  .toc li { margin-bottom: 3px; }
   @media (prefers-color-scheme: dark) {
     body { color: #e8e8e8; background: #121212; }
     h2 { border-top-color: #333; }
     .updated { color: #9a9a9a; }
     .summary { background: #1b2430; border-left-color: #5b91d6; }
+    .note { background: #2a2517; border-left-color: #d4af37; }
     th, td { border-bottom-color: #333; }
     code { background: #262626; }
+    a { color: #78aeed; }
   }
 </style>
 </head>
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Devotional apps published by Ini &middot; Effective 16 August 2026</p>
+<p class="updated">Devotional Android apps published by Ini &middot; Effective 24 August 2026</p>
 
 <div class="summary">
-  <p><strong>In short:</strong> This app does not ask you to create an account and does not collect
+  <p><strong>In short:</strong> Our apps do not ask you to create an account and do not collect
   your name, email address, phone number, contacts, photos, or precise location.</p>
-  <p>The app shows advertisements supplied by Google AdMob. To do that, Google receives your
-  device's advertising ID and technical information about your device. That is the only routine
-  transfer of information out of the app.</p>
+  <p>The apps show advertisements supplied by Google AdMob. To do that, Google receives your
+  device's advertising ID and technical information about your device. Where an app streams
+  audio, our content host also sees the network request. Those are the only routine transfers
+  of information out of the app.</p>
+  <p>Where the law requires it, we ask your permission before personalised ads are shown, and you
+  can change that answer at any time from inside the app.</p>
 </div>
 
 <p>This policy applies to the app you are using and to every Android devotional application
-published by Ini ("we", "us"). Those apps share a single design &mdash; bundled devotional audio and
-images, no account, no server of our own, and advertising supplied by Google AdMob &mdash; so one
-policy describes all of them accurately. Please read it before using the app.</p>
+published by <strong>Ini</strong> ("we", "us"). Those apps share a single design &mdash; devotional
+audio and images, no account, no server of our own, and advertising supplied by Google AdMob
+&mdash; so one policy describes all of them accurately. Please read it before using the app.</p>
+
+<p><strong>Ini is the data controller</strong> for the limited processing described here. Contact
+details are in section 16.</p>
+
+<div class="toc">
+<p><strong>Contents</strong></p>
+<ul>
+  <li>1. Information we collect ourselves</li>
+  <li>2. Information collected by Google AdMob</li>
+  <li>3. Content delivery and streaming</li>
+  <li>4. Why we process information, and our legal bases</li>
+  <li>5. Your advertising choices</li>
+  <li>6. Consent (EEA, UK, Switzerland)</li>
+  <li>7. Permissions our apps request, and why</li>
+  <li>8. Information stored on your device</li>
+  <li>9. Children</li>
+  <li>10. Data retention and security</li>
+  <li>11. Your rights</li>
+  <li>12. California and other US state privacy rights</li>
+  <li>13. India &mdash; Digital Personal Data Protection Act</li>
+  <li>14. International data transfers</li>
+  <li>15. Third-party services and Google Play Data Safety</li>
+  <li>16. Changes, and how to contact us</li>
+</ul>
+</div>
 
 <h2>1. Information we collect ourselves</h2>
 
-<p><strong>None.</strong> The app has no sign-in, no user profiles, and no server of our own. We do
-not operate a backend, we do not receive analytics, and we cannot identify you. Nothing you do in
-the app is transmitted to us.</p>
+<p><strong>None.</strong> The apps have no sign-in, no user profiles, and no server of our own. We
+do not operate a backend that stores information about you, we do not receive analytics, and we
+cannot identify you. Nothing you do inside an app is transmitted to us. We receive only aggregated,
+non-identifying advertising reports from Google &mdash; for example total impressions and earnings
+&mdash; from which no individual can be identified.</p>
 
 <h2>2. Information collected by Google AdMob</h2>
 
-<p>The app displays advertisements through Google AdMob, a service provided by Google. Depending on
-the app, these appear as a banner within a screen, as an occasional full-screen advertisement at a
-natural break such as moving between screens, and as an advertisement shown while the app is
-opening. Google acts as an independent data controller for this activity and collects the following
-automatically when an ad is requested or shown:</p>
+<p>The apps display advertisements through Google AdMob, a service provided by Google. Depending on
+the app these appear as a banner within a screen, as an occasional full-screen advertisement at a
+natural break such as moving between screens, and in some apps as an advertisement shown while the
+app is opening. <strong>Google acts as an independent data controller</strong> for this activity and
+collects the following automatically when an ad is requested or shown:</p>
 
 <ul>
   <li><strong>Advertising ID</strong> &mdash; a resettable identifier assigned to your device by
@@ -103,91 +153,235 @@ automatically when an ad is requested or shown:</p>
 </ul>
 
 <p>This information is handled under Google's own privacy policy, which we do not control:
-<code>https://policies.google.com/privacy</code>. Details of how Google uses data from apps that
-use its services are published at <code>https://policies.google.com/technologies/partner-sites</code>.</p>
+<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Details of how Google
+uses data from apps that use its services are published at
+<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 
-<h2>3. Your advertising choices</h2>
+<h2>3. Content delivery and streaming</h2>
+
+<p>Our apps differ in how they deliver their devotional content:</p>
+
+<ul>
+  <li><strong>Apps with bundled content.</strong> The audio and images are packaged inside the app
+      and work offline. Playing them makes no network request at all.</li>
+  <li><strong>Apps that stream or download content.</strong> The app fetches its list of tracks and
+      then requests each audio file over the internet from our content hosting provider when you
+      play it.</li>
+</ul>
+
+<p>Where an app streams, your device connects directly to that hosting provider. As with any
+internet request, the provider may log ordinary technical details such as your IP address, the file
+requested, and the time of the request. We do not add any identifier of our own to these requests,
+we do not use cookies or tracking pixels in them, and we do not receive a per-user record of what
+you listened to. Connections use HTTPS.</p>
+
+<h2>4. Why we process information, and our legal bases</h2>
+
+<p>The limited processing described in this policy happens for these purposes:</p>
+
+<table>
+  <tr><th>Purpose</th><th>Legal basis (UK/EU GDPR)</th></tr>
+  <tr>
+    <td>Showing <strong>personalised</strong> advertisements</td>
+    <td>Your <strong>consent</strong>, collected through the form described in section 6. You may
+        withdraw it at any time.</td>
+  </tr>
+  <tr>
+    <td>Showing <strong>non-personalised</strong> advertisements, and the limited data needed for
+        frequency capping, reporting and fraud prevention</td>
+    <td>Our <strong>legitimate interests</strong> in funding a free app and protecting it from
+        fraudulent or invalid activity.</td>
+  </tr>
+  <tr>
+    <td>Delivering the content you asked for, where the app streams</td>
+    <td><strong>Performance of the service</strong> you requested by opening a track.</td>
+  </tr>
+  <tr>
+    <td>Keeping the app secure and functioning</td>
+    <td>Our <strong>legitimate interests</strong>, and compliance with legal obligations where
+        applicable.</td>
+  </tr>
+</table>
+
+<p>We do not carry out profiling that produces legal or similarly significant effects, and we make
+no automated decisions about you.</p>
+
+<h2>5. Your advertising choices</h2>
 
 <h3>Resetting or deleting your advertising ID</h3>
+
 <p>You can reset your advertising ID at any time, or delete it entirely so that apps can no longer
 use it, from your device settings. On most Android devices this is under
-<strong>Settings &rarr; Privacy &rarr; Ads</strong> (the exact path varies by manufacturer). If you
-delete the ID, the app will still show advertisements, but they will not be personalised.</p>
+<code>Settings &rarr; Privacy &rarr; Ads</code> or <code>Settings &rarr; Google &rarr; All services
+&rarr; Ads</code> (the exact path varies by manufacturer). If you delete the ID, the app will still
+show advertisements, but they will not be personalised.</p>
 
-<h3>Consent (European Economic Area, United Kingdom, Switzerland)</h3>
-<p>If you are located in these regions, the app presents a consent form from Google's User Messaging
-Platform before personalised advertising is enabled. Your choice is stored on your device and
-passed to Google.</p>
-<p>You can change your choice at any time using the <strong>Privacy options</strong> button on the
-privacy policy screen inside the app, where that option is applicable to your region. If you decline
-personalised advertising, the app continues to work normally and shows non-personalised
-advertisements instead.</p>
+<h3>Turning off ad personalisation</h3>
 
-<h2>4. Permissions our apps request, and why</h2>
+<p>The same device settings screen lets you switch off personalised advertising across your whole
+device, for every app, not just ours.</p>
+
+<h3>Changing your consent inside the app</h3>
+
+<p>Where a consent choice applies to your region, you can review or withdraw it at any time using
+the <strong>Privacy options</strong> control, available from the app's navigation menu and on its
+privacy policy screen. If you decline personalised advertising the app continues to work normally
+and shows non-personalised advertisements instead.</p>
+
+<h2>6. Consent (European Economic Area, United Kingdom, Switzerland)</h2>
+
+<p>If you are located in these regions, or in another region where consent is required, the app
+presents a consent form from <strong>Google's User Messaging Platform</strong> before personalised
+advertising is enabled. Your choice is stored on your device and passed to Google.</p>
+
+<p>Withdrawing consent does not affect the lawfulness of processing carried out before you withdrew
+it. Where we rely on legitimate interests rather than consent, you have the right to object &mdash;
+see section 11.</p>
+
+<h2>7. Permissions our apps request, and why</h2>
 
 <p>Our apps differ in what they offer, so <strong>not every app requests every permission listed
 here</strong>. Each app requests only what its own features need. The exact list for the app you
 installed is shown on its Google Play listing under "App permissions", and by your device under
-Settings &rarr; Apps.</p>
+<code>Settings &rarr; Apps</code>.</p>
 
 <table>
   <tr><th>Permission</th><th>Why it is needed</th></tr>
-  <tr><td>Internet &amp; network state</td><td>To load advertisements. The devotional audio and all images are bundled inside the app and work offline.</td></tr>
-  <tr><td>Advertising ID</td><td>Required by Android so that Google AdMob can serve ads.</td></tr>
+  <tr><td>Internet &amp; network state</td><td>To request advertisements, and &mdash; in apps that stream &mdash; to load the content list and the audio you play. In apps with bundled content, only advertising uses the network.</td></tr>
+  <tr><td>Advertising ID</td><td>Required by Android so that Google AdMob can serve and measure ads.</td></tr>
+  <tr><td>Foreground service &amp; media playback</td><td>In apps that play audio, so playback continues while the app is in the background or the screen is off.</td></tr>
   <tr><td>Notifications</td><td>In apps that play audio, to show the media notification with play, pause and seek controls. Playback works whether or not you allow it.</td></tr>
-  <tr><td>Set wallpaper</td><td>Only in apps with a wallpaper gallery, and only when you tap "Set as Wallpaper" and confirm.</td></tr>
-  <tr><td>Modify system settings</td><td>Only in apps that offer "Set as Ringtone", "Set as Alarm" or "Set as Notification", and only when you choose one. Used solely to register the bundled audio as your chosen tone.</td></tr>
-  <tr><td>Storage (older Android versions only)</td><td>On Android 9 and earlier, to write the bundled audio file to your device so the system can use it as a tone. No other files are read or modified.</td></tr>
+  <tr><td>Set wallpaper</td><td>Only in apps with a wallpaper gallery, and only when you tap "Set as Wallpaper" and confirm. The image is applied locally; nothing is uploaded and your gallery is never read.</td></tr>
+  <tr><td>Modify system settings</td><td>Only in apps that offer "Set as Ringtone", "Set as Alarm" or "Set as Notification", and only when you choose one. Used solely to register the app's audio as your chosen tone.</td></tr>
+  <tr><td>Storage (older Android versions only)</td><td>On Android 9 and earlier, to write the audio file to your device so the system can use it as a tone. No other files are read or modified.</td></tr>
   <tr><td>Audio settings</td><td>Used by audio playback.</td></tr>
 </table>
 
-<p>Our apps do not request access to your camera, microphone, contacts, calendar, SMS, call logs,
-photo library, or precise location.</p>
+<p>Our apps <strong>do not</strong> request access to your camera, microphone, contacts, calendar,
+SMS, call logs, photo library, or precise location.</p>
 
-<h2>5. Information stored on your device</h2>
+<h2>8. Information stored on your device</h2>
 
 <p>The app stores your advertising consent choice and standard Android app preferences locally on
 your device. If the app offers a ringtone, alarm or notification-tone feature and you use it, a copy
-of the bundled audio file is written to your device's media storage so the Android system can play
-it. Uninstalling the app removes its locally stored data; a tone file you have saved may remain
-until you delete it.</p>
+of the audio file is written to your device's media storage so the Android system can play it.</p>
 
-<h2>6. Children</h2>
+<p>Uninstalling the app removes its locally stored data. A tone file you have saved may remain until
+you delete it. None of this local data is transmitted to us.</p>
 
-<p>These are general-audience devotional applications. They are not directed at children, and we do
-not knowingly collect any information from children. If you believe a child has provided information
-through one of our apps, please contact us and we will address it.</p>
+<h2>9. Children</h2>
 
-<h2>7. Data retention and security</h2>
+<p>These are general-audience devotional applications. They are <strong>not directed at
+children</strong>, and we do not knowingly collect any information from children under 13, or under
+the equivalent minimum age in your jurisdiction. If you believe a child has provided information
+through one of our apps, please contact us and we will address it promptly.</p>
+
+<h2>10. Data retention and security</h2>
 
 <p>Because we do not collect or receive personal information, we hold nothing to retain or delete.
-Information collected by Google AdMob is retained according to Google's own retention practices,
-described in its privacy policy.</p>
+Your consent choice and preferences live only on your device.</p>
 
-<h2>8. Your rights</h2>
+<p>Information collected by Google AdMob is retained according to Google's own retention practices,
+described in its privacy policy. Logs held by our content hosting provider are retained under that
+provider's practices.</p>
 
-<p>Depending on where you live, you may have rights to access, correct, delete, or restrict the use
-of personal information, and to withdraw consent. Because we hold no personal information about
-you, requests concerning advertising data should be directed to Google, whose privacy policy
-explains how to exercise those rights. You may withdraw advertising consent at any time as
-described in section 3.</p>
+<p>All network connections made by our apps use encrypted HTTPS. No method of transmission over the
+internet is completely secure, but we deliberately minimise the data our apps handle at all, which
+is the strongest protection we can offer.</p>
 
-<h2>9. Third-party services</h2>
+<h2>11. Your rights</h2>
 
-<p>Our apps use one third-party service: <strong>Google AdMob</strong> (including Google's User
-Messaging Platform for consent). No other analytics, tracking, social media, or advertising
-services are integrated.</p>
+<p>Depending on where you live, you may have the right to:</p>
 
-<h2>10. Changes to this policy</h2>
+<ul>
+  <li>Access the personal information held about you;</li>
+  <li>Request correction or deletion of that information;</li>
+  <li>Object to, or request restriction of, certain processing;</li>
+  <li>Withdraw consent you previously gave;</li>
+  <li>Receive your information in a portable form;</li>
+  <li>Opt out of the sale or sharing of personal information for targeted advertising;</li>
+  <li>Lodge a complaint with your local data protection authority. In the UK this is the
+      Information Commissioner's Office; in the EEA it is your national supervisory authority.</li>
+</ul>
 
-<p>We may update this policy when our apps change. The revised version will be included in the app
-update and published at this address, and the effective date will change. Continuing to use the app
-after an update means you accept the revised policy.</p>
+<div class="note">
+  <p><strong>Practical note:</strong> because we operate no accounts and hold no database that
+  identifies you, we usually cannot locate information about a specific person, and asking us to
+  delete "your data" would have nothing to act on. The effective routes are the device controls in
+  section 5, and contacting Google directly about data Google holds. We will help wherever we can
+  &mdash; please write to us using the details in section 16.</p>
+</div>
 
-<h2>11. Contact</h2>
+<h2>12. California and other US state privacy rights</h2>
 
-<p>Questions about this policy, or about privacy in any of our apps, can be sent to:</p>
-<p><strong>ishanaraman2014@gmail.com</strong></p>
+<p>We do not sell personal information for money. However, California law (the CCPA as amended by
+the CPRA) defines "<strong>sale</strong>" and "<strong>sharing</strong>" broadly enough that
+<strong>allowing an advertising identifier to be used for personalised, cross-context behavioural
+advertising can fall within those terms even when no money changes hands</strong>. We disclose this
+rather than rely on the narrower everyday meaning of "sell".</p>
+
+<p>To opt out, use either control in section 5: turn off ad personalisation in your device settings,
+or delete your advertising ID. Either one stops the personalised advertising described above, and
+neither requires you to contact us or identify yourself.</p>
+
+<p>California residents also have rights to know, delete, correct, and to be free from
+discrimination for exercising those rights. Residents of states with comparable laws &mdash;
+including Virginia, Colorado, Connecticut, Utah, Texas, Oregon and Montana &mdash; have similar
+rights to access, delete and opt out of targeted advertising. The practical note in section 11
+applies equally to these requests.</p>
+
+<p>We do not knowingly sell or share the personal information of consumers under 16 years of age.</p>
+
+<h2>13. India &mdash; Digital Personal Data Protection Act</h2>
+
+<p>We are based in India. Where the Digital Personal Data Protection Act, 2023 applies to you, the
+lawful basis for personalised advertising is your consent, obtained as described in section 6, and
+you may withdraw it at any time with the same ease. As set out in section 1, we act as a Data
+Fiduciary only for the minimal processing described here and hold no personal data about you
+ourselves. Grievances may be sent to the contact address in section 16 and will be acknowledged
+within the period required by law.</p>
+
+<h2>14. International data transfers</h2>
+
+<p>Our service providers, including Google, operate globally. Information collected through the app
+may therefore be processed on servers located outside your country, including in countries whose
+data protection laws differ from those where you live. Those providers use recognised safeguards for
+such transfers, such as the European Commission's standard contractual clauses and the UK
+International Data Transfer Addendum. We ourselves transfer nothing, because we receive nothing.</p>
+
+<h2>15. Third-party services and Google Play Data Safety</h2>
+
+<p>Our apps use one third-party service provider: <strong>Google AdMob</strong>, including Google's
+User Messaging Platform for consent. Apps that stream also connect to our content hosting provider
+for the audio itself. <strong>No analytics, tracking, social media, attribution or advertising SDKs
+of any other kind are integrated.</strong></p>
+
+<p>Advertisements may link to websites or apps operated by advertisers. We do not control those
+destinations and are not responsible for their privacy practices. We encourage you to read the
+privacy policy of any third-party service you visit.</p>
+
+<p>Each app's Google Play listing carries a <strong>Data safety</strong> section describing what is
+collected and shared. That section and this policy are intended to say the same thing; the
+advertising ID and the approximate-location inference described in section 2 are declared there as
+collected and shared for advertising.</p>
+
+<h2>16. Changes, and how to contact us</h2>
+
+<p>We may update this policy when our apps change or when the law changes. The revised version will
+be published at this address and included in the next app update, and the effective date at the top
+of this page will change. Continuing to use an app after an update means you accept the revised
+policy. Where the law requires it, significant changes will be brought to your attention inside the
+app.</p>
+
+<p>Questions about this policy, requests concerning your rights, or privacy concerns about any of
+our apps can be sent to:</p>
+
+<p><strong><a href="mailto:ishanaraman2014@gmail.com">ishanaraman2014@gmail.com</a></strong></p>
+
+<p>We aim to respond to privacy enquiries within 30 days.</p>
+
+<p class="updated" style="margin-top:28px">Data controller: Ini &middot; Published from India
+&middot; Effective 24 August 2026</p>
 
 </body>
 </html>
