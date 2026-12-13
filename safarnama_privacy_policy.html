@@ -59,7 +59,7 @@
 <h1>Privacy Policy</h1>
 <p><strong>Safarnama</strong> – your private travel diary (Android app
 <code>ini.saraswathi.suprabhatham</code>), published on Google Play by Ini.</p>
-<p class="date">Effective date: 12 December 2026</p>
+<p class="date">Effective date: 13 December 2026</p>
 </header>
 
 <section>
@@ -68,8 +68,11 @@
   <li>Your location history (places, trips, routes, speeds and heights) is
       <strong>stored only on your phone</strong>. We have no servers and never
       receive it.</li>
-  <li>There is <strong>no account and no cloud sync</strong>. Nothing you record is
-      uploaded by the app.</li>
+  <li>There is <strong>no account and no cloud sync</strong>.</li>
+  <li>To show place names and maps, the app sends the <strong>precise location of
+      individual places</strong> to your phone's geocoding service (usually Google)
+      and requests map images for the area shown from OpenStreetMap. See
+      section 2.</li>
   <li>Your location history is <strong>never sold</strong> and
       <strong>never given to advertisers</strong>.</li>
   <li>The app shows ads from <strong>Google AdMob</strong>. AdMob may collect device
@@ -101,14 +104,17 @@ speed and height (altitude above sea level) of your trips.</p>
       showing. The app does not request background location permission
       (ACCESS_BACKGROUND_LOCATION). You can pause it from the app or the
       notification at any time.</li>
-  <li><strong>Never shared or sold.</strong> Your location history is not shared
-      with us, with advertisers or with any other third party, and it is never
-      passed to the advertising SDK.</li>
+  <li><strong>Never sold or used for ads.</strong> Your location history is not
+      sent to us or given to advertisers, and the app never passes it to the
+      advertising SDK. Location leaves your phone only for the place-name and map
+      lookups described below, and when you share or export it yourself.</li>
   <li><strong>Place names.</strong> To show a street or area name instead of
       coordinates, the app asks your phone's built-in Android geocoding service
-      for the address of that single point. That service is provided by your
-      device (on most phones, by Google) and receives only the point being looked
-      up, not your history. The result is stored on your device.</li>
+      for the address of that place. This sends the place's precise location
+      (latitude and longitude) off your phone to the service provider (on most
+      phones, Google), which handles it under its own privacy policy. It happens
+      automatically when a place without a saved name is shown. Each request
+      contains only the point being looked up, not your whole history. The result is stored on your device.</li>
   <li><strong>Maps.</strong> Your routes are drawn on your phone. To show the map
       underneath, the app downloads map images (tiles) for the area on screen from
       OpenStreetMap's tile servers. Like any web request, this reveals your IP
@@ -128,7 +134,7 @@ speed and height (altitude above sea level) of your trips.</p>
 summary, or export a route (GPX) or spreadsheet (CSV), the app prepares a message
 or file and hands it to the app you choose (for example WhatsApp or Gmail).
 Backups are saved only to the place you pick, such as Downloads or Google Drive.
-The app itself uploads nothing; what you send is then handled by the app and
+We do not receive them; what you send is then handled by the app and
 people you send it to. Backup and export files contain your location history, so
 keep them somewhere private.</p>
 <p>Your location history is excluded from Android's automatic Google Drive
